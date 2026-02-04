@@ -1,0 +1,205 @@
+population_group_id,population_group_name,measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year,val,upper,lower
+1,All Population,5,Prevalence,26,Papua New Guinea,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0562444001287388,0.0609859177169014,0.0524480438686816
+1,All Population,5,Prevalence,15,Myanmar,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0543809861361701,0.0582883736646003,0.0514002936225617
+1,All Population,5,Prevalence,39,Tajikistan,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.1275258386294061,0.1419863249088411,0.1158335128481417
+1,All Population,5,Prevalence,10,Cambodia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0497871712438106,0.0533747283755761,0.046725119028828
+1,All Population,5,Prevalence,50,Montenegro,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0691806284254531,0.0743116039057302,0.0640327743403413
+1,All Population,5,Prevalence,17,Sri Lanka,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.055075929780921,0.0586892109996461,0.052164040161888
+1,All Population,5,Prevalence,23,Kiribati,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0762591482989916,0.0828555022372644,0.0714321391412213
+1,All Population,5,Prevalence,28,Solomon Islands,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0818160832462743,0.0892548404000714,0.0758174956828536
+1,All Population,5,Prevalence,68,Republic of Korea,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0621748644935775,0.0665904443664662,0.0578850343773867
+1,All Population,5,Prevalence,27,Samoa,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0804235153406392,0.0873290129289458,0.0746288470071024
+1,All Population,5,Prevalence,14,Maldives,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.058466778946957,0.0625900495817327,0.0543722590404834
+1,All Population,5,Prevalence,41,Uzbekistan,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.132675722735848,0.1448692891796662,0.1227919887595845
+1,All Population,5,Prevalence,18,Thailand,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0503139830188741,0.0540705368037066,0.0471402396022654
+1,All Population,5,Prevalence,62,Russian Federation,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0886822797968639,0.0979183980691411,0.0814616749663144
+1,All Population,5,Prevalence,34,Azerbaijan,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.1271218558552254,0.1372256798770342,0.1185884116850805
+1,All Population,5,Prevalence,75,Austria,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0850470599499825,0.0895707553177253,0.0810349136094761
+1,All Population,5,Prevalence,30,Vanuatu,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0882559760947051,0.0963167952945431,0.0823714970740948
+1,All Population,5,Prevalence,88,Malta,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0589060328456491,0.0643562818320397,0.0545551489271292
+1,All Population,5,Prevalence,61,Republic of Moldova,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0889736458629665,0.0961260258613236,0.0826823707739646
+1,All Population,5,Prevalence,115,Jamaica,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0806661278366161,0.0863812080483223,0.0750845042700167
+1,All Population,5,Prevalence,25,Micronesia (Federated States of),3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0825369641609205,0.0891407455346702,0.0763697643089913
+1,All Population,5,Prevalence,52,Romania,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0663129290771268,0.071668919659071,0.0626988330751314
+1,All Population,5,Prevalence,122,Ecuador,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0693547260414214,0.0744699354805018,0.0652915672959817
+1,All Population,5,Prevalence,144,Jordan,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0654021021065093,0.0714090951644156,0.0607025341270277
+1,All Population,5,Prevalence,173,Gabon,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0783932951468221,0.0866480424941265,0.071151840549064
+1,All Population,5,Prevalence,109,Cuba,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0906592135630957,0.0981360352582372,0.0860069943568508
+1,All Population,5,Prevalence,97,Argentina,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0738542594819692,0.0818421166344331,0.0675833385701109
+1,All Population,5,Prevalence,126,Costa Rica,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0633168652424475,0.0680668464742272,0.0584207423932422
+1,All Population,5,Prevalence,81,Germany,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0880426682808075,0.0940804291288376,0.0821594486916347
+1,All Population,5,Prevalence,162,Bhutan,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0578345314521728,0.0633561804924025,0.053254644352661
+1,All Population,5,Prevalence,108,Belize,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0878788679581207,0.0935410885322594,0.0821496565400926
+1,All Population,5,Prevalence,16,Philippines,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0573193402537379,0.0621167287799112,0.0535291127794218
+1,All Population,5,Prevalence,63,Ukraine,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0966765261633284,0.1080131162132297,0.0874360023945719
+1,All Population,5,Prevalence,29,Tonga,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0742188229060426,0.0802951973196735,0.0688851791657768
+1,All Population,5,Prevalence,43,Albania,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0738869473304479,0.0804407127362196,0.068236071191438
+1,All Population,5,Prevalence,77,Cyprus,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0568981784562986,0.0620467084860619,0.052663217057814
+1,All Population,5,Prevalence,11,Indonesia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0593188968358405,0.0639574314126937,0.0556688108877429
+1,All Population,5,Prevalence,133,Venezuela (Bolivarian Republic of),3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0644825050204146,0.0693679393615039,0.0603203770113911
+1,All Population,5,Prevalence,156,United Arab Emirates,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0676351203697673,0.0734922777264536,0.0619385099361588
+1,All Population,5,Prevalence,49,North Macedonia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0661340421810958,0.0700517255872561,0.0622103299123827
+1,All Population,5,Prevalence,146,Lebanon,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0756241446618832,0.082387381984712,0.0691081522322959
+1,All Population,5,Prevalence,110,Dominica,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0855854392252164,0.0920611374780701,0.0796141750752136
+1,All Population,5,Prevalence,67,Japan,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0622023937096677,0.0670823539865243,0.0580370426064311
+1,All Population,5,Prevalence,36,Kazakhstan,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.1063031782334145,0.1133774006662266,0.0995824011603625
+1,All Population,5,Prevalence,58,Estonia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0771086428121612,0.0837072357224534,0.0730617471302498
+1,All Population,5,Prevalence,180,Kenya,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0671874638682366,0.0734223707886429,0.0622483009675873
+1,All Population,5,Prevalence,7,Democratic People's Republic of Korea,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0723995485462812,0.0784686040009266,0.0672847028826969
+1,All Population,5,Prevalence,90,Norway,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0769729807013302,0.082792719586913,0.0720464477241832
+1,All Population,5,Prevalence,210,Liberia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0825439047480826,0.0916550572391365,0.0747699328826267
+1,All Population,5,Prevalence,155,Türkiye,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0755554148948723,0.0811184551471309,0.0690706432739117
+1,All Population,5,Prevalence,121,Bolivia (Plurinational State of),3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0650865169670543,0.0698325030617768,0.0609682618377549
+1,All Population,5,Prevalence,20,Viet Nam,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0513888848225868,0.0547326286563213,0.0485574762201146
+1,All Population,5,Prevalence,117,Saint Vincent and the Grenadines,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0957871233336293,0.1024316735916479,0.0899087664104077
+1,All Population,5,Prevalence,148,Morocco,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.071087643546457,0.0773706967966518,0.0657425123935894
+1,All Population,5,Prevalence,215,Sao Tome and Principe,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0929624721955875,0.1034715781279879,0.0832860530372896
+1,All Population,5,Prevalence,74,Andorra,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0553607345619094,0.0598849365191457,0.0517724417920791
+1,All Population,5,Prevalence,60,Lithuania,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0893451263338303,0.0964576451779113,0.0838039705695096
+1,All Population,5,Prevalence,83,Iceland,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0562200530338868,0.060848281228287,0.0526866230704561
+1,All Population,5,Prevalence,169,Central African Republic,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0765541138909117,0.0837451004743894,0.0695075846180717
+1,All Population,5,Prevalence,182,Malawi,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0660411542929147,0.0717345174265798,0.0602002519182585
+1,All Population,5,Prevalence,54,Slovakia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0712834336200128,0.0767094081547364,0.0664534988024333
+1,All Population,5,Prevalence,123,Peru,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0628166659295534,0.0677120338312879,0.0585235603542744
+1,All Population,5,Prevalence,157,Yemen,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0870616836666157,0.094883063898357,0.0802209762053074
+1,All Population,5,Prevalence,87,Luxembourg,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0748812085520439,0.0820153182974341,0.0678483210959102
+1,All Population,5,Prevalence,86,Italy,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0743455543424116,0.0803025133756201,0.0700233344265845
+1,All Population,5,Prevalence,128,Guatemala,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0681616061620387,0.0745315381544798,0.0632431771746205
+1,All Population,5,Prevalence,22,Fiji,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0799001692799179,0.0863302488350779,0.0738340327321979
+1,All Population,5,Prevalence,135,Brazil,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0660012984510554,0.0714634858956483,0.061719542697467
+1,All Population,5,Prevalence,99,Uruguay,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0684306060104436,0.0737402158898112,0.0637719040563655
+1,All Population,5,Prevalence,175,Burundi,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0685853595217396,0.0749893444356248,0.0626328678560006
+1,All Population,5,Prevalence,19,Timor-Leste,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0544304770298004,0.0582128494433581,0.051205430455966
+1,All Population,5,Prevalence,76,Belgium,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0655812527110987,0.0718364797834961,0.0602254895172347
+1,All Population,5,Prevalence,112,Grenada,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0891268535684687,0.095184666633648,0.0834799055558568
+1,All Population,5,Prevalence,171,Democratic Republic of the Congo,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0774329107497256,0.0851812635675368,0.0702524901138154
+1,All Population,5,Prevalence,217,Sierra Leone,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0829794209916569,0.0914612614623934,0.0752576460584659
+1,All Population,5,Prevalence,51,Poland,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0682783288691064,0.0749477075692215,0.0632061534027892
+1,All Population,5,Prevalence,105,Antigua and Barbuda,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0794136222046778,0.0856355882380533,0.0739423242677408
+1,All Population,5,Prevalence,45,Bulgaria,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0839349592088214,0.0894817743694782,0.0793431768485599
+1,All Population,5,Prevalence,13,Malaysia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0613064361304852,0.0656990945740139,0.0573370519034802
+1,All Population,5,Prevalence,38,Mongolia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.1045947786257333,0.111469097762604,0.0971003014378614
+1,All Population,5,Prevalence,79,Finland,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0763626183413524,0.082081978937531,0.0718030328258558
+1,All Population,5,Prevalence,125,Colombia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0764384663661744,0.084121902862646,0.0702273510900463
+1,All Population,5,Prevalence,203,Cabo Verde,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0984498830490353,0.1090814208575633,0.088709244350521
+1,All Population,5,Prevalence,44,Bosnia and Herzegovina,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0735129017347054,0.0781823783628096,0.0689326521173393
+1,All Population,5,Prevalence,184,Mozambique,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0793813307361107,0.0866641824541389,0.0729264333566845
+1,All Population,5,Prevalence,189,United Republic of Tanzania,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0702924681871735,0.0778526883570988,0.0638057258620006
+1,All Population,5,Prevalence,24,Marshall Islands,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0792708456163494,0.0865174909704955,0.0738501201608241
+1,All Population,5,Prevalence,35,Georgia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.1233459848093487,0.1305589903006103,0.1153421148872644
+1,All Population,5,Prevalence,168,Angola,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.080094684830082,0.088147961212044,0.0730205081903093
+1,All Population,5,Prevalence,92,Spain,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0678660673350304,0.073764204824764,0.0628771034362451
+1,All Population,5,Prevalence,69,Singapore,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0712212496719669,0.0767739541478391,0.0663708040684318
+1,All Population,5,Prevalence,216,Senegal,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0882159871302859,0.0974262107576759,0.0799690922580342
+1,All Population,5,Prevalence,53,Serbia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0641521252262956,0.0690212727673545,0.060053971605907
+1,All Population,5,Prevalence,320,Cook Islands,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0599891059536473,0.0647408129311136,0.0560806286386239
+1,All Population,5,Prevalence,196,South Africa,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0778946475648588,0.0851387217601679,0.0721577977057133
+1,All Population,5,Prevalence,80,France,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0995697554212344,0.1106293483585187,0.0887481762281703
+1,All Population,5,Prevalence,101,Canada,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0930148834902167,0.1001963087557306,0.0858542738033272
+1,All Population,5,Prevalence,78,Denmark,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0627703910736951,0.0674301473801065,0.0590527867119299
+1,All Population,5,Prevalence,181,Madagascar,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0777515364532657,0.0853533449485695,0.0714534604304422
+1,All Population,5,Prevalence,141,Egypt,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0996915566222364,0.1069801005043615,0.0930639783042594
+1,All Population,5,Prevalence,172,Equatorial Guinea,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0778129586639827,0.0854660404570351,0.070843314828167
+1,All Population,5,Prevalence,170,Congo,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0815664181191949,0.0890289700257199,0.0746844683616738
+1,All Population,5,Prevalence,367,Monaco,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0527485785470297,0.0574761832045531,0.0485602328954267
+1,All Population,5,Prevalence,94,Switzerland,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0594812776801093,0.0643768015934248,0.0550356057871157
+1,All Population,5,Prevalence,33,Armenia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.1006318043764513,0.1058192325824785,0.0947638855967194
+1,All Population,5,Prevalence,177,Djibouti,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0702684969213737,0.0771232209973181,0.0642487442870958
+1,All Population,5,Prevalence,191,Zambia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0697691789107373,0.0763800078273194,0.0635935539289238
+1,All Population,5,Prevalence,71,Australia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0655722365193315,0.0713332152828976,0.0600746336589829
+1,All Population,5,Prevalence,130,Mexico,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0801701402142393,0.086410355610395,0.0750135359787577
+1,All Population,5,Prevalence,47,Czechia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0834218253945846,0.0906517492032289,0.077263665532779
+1,All Population,5,Prevalence,114,Haiti,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.096672784959813,0.1053476694770444,0.0892499168392572
+1,All Population,5,Prevalence,89,Netherlands,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0644335327968744,0.0706607240777845,0.0590386979603436
+1,All Population,5,Prevalence,107,Barbados,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0796402669656737,0.0864951088738793,0.0736958954863016
+1,All Population,5,Prevalence,40,Turkmenistan,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.1361101793256005,0.1476745803462665,0.1248072760402598
+1,All Population,5,Prevalence,205,Côte d'Ivoire,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0837321723022537,0.093005421890628,0.0762269529163918
+1,All Population,5,Prevalence,194,Lesotho,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0746659696164872,0.0814211683095325,0.0684942972331099
+1,All Population,5,Prevalence,46,Croatia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0596509190061044,0.0655976882116212,0.055813348776543
+1,All Population,5,Prevalence,351,Guam,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0797580315685267,0.0856683910377358,0.0743383977987766
+1,All Population,5,Prevalence,57,Belarus,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0906717489663206,0.0957785681014174,0.0856040590934491
+1,All Population,5,Prevalence,198,Zimbabwe,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0885408834039637,0.0970739498916716,0.0813591964721483
+1,All Population,5,Prevalence,132,Panama,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0690850281331557,0.0746800208847456,0.0643865822988272
+1,All Population,5,Prevalence,37,Kyrgyzstan,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.1204355652913417,0.1286606932743844,0.1125397363002266
+1,All Population,5,Prevalence,139,Algeria,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0860518313178966,0.0929943794543824,0.07939554342217
+1,All Population,5,Prevalence,91,Portugal,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0617023258853701,0.0665945250739179,0.057560528942543
+1,All Population,5,Prevalence,143,Iraq,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0936035405581595,0.1011675690471659,0.0867964738542291
+1,All Population,5,Prevalence,218,Togo,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0845228307474768,0.0942699931682496,0.0767332967539924
+1,All Population,5,Prevalence,435,South Sudan,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0660625602199354,0.0727448364495679,0.0601213798953302
+1,All Population,5,Prevalence,186,Seychelles,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0552254812227295,0.0593277925592101,0.0519757717992958
+1,All Population,5,Prevalence,85,Israel,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0612621080253783,0.066370921863619,0.0563000188364384
+1,All Population,5,Prevalence,380,Palau,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0797671733895217,0.0862918694780494,0.0741148511983204
+1,All Population,5,Prevalence,6,China,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0653092093105075,0.0707149635648445,0.0608749376215993
+1,All Population,5,Prevalence,298,American Samoa,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0788377483073011,0.0841902337450491,0.0737243049156196
+1,All Population,5,Prevalence,150,Oman,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0883114948651282,0.0969216910558139,0.0805113905865518
+1,All Population,5,Prevalence,98,Chile,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0653888601216958,0.0700274814559679,0.0611701088091246
+1,All Population,5,Prevalence,161,Bangladesh,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0598802197399833,0.065115869397489,0.0553182203786522
+1,All Population,5,Prevalence,374,Niue,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0753110865161849,0.0813825723399872,0.0704992597460183
+1,All Population,5,Prevalence,193,Botswana,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0749333512331624,0.0828463242743674,0.0688718441880305
+1,All Population,5,Prevalence,12,Lao People's Democratic Republic,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0532705905731074,0.0570211442533406,0.0498404252340919
+1,All Population,5,Prevalence,55,Slovenia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0601039640713704,0.064766655071182,0.0562876058231293
+1,All Population,5,Prevalence,183,Mauritius,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0593353544463755,0.064340382155211,0.0560644134309262
+1,All Population,5,Prevalence,207,Ghana,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0775782094696131,0.0850655403344106,0.0712622471822905
+1,All Population,5,Prevalence,176,Comoros,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0723601041382004,0.0788865193970266,0.0660877900913461
+1,All Population,5,Prevalence,136,Paraguay,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0689715483388982,0.0744049457971165,0.0646389840025376
+1,All Population,5,Prevalence,179,Ethiopia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0624551972232118,0.0685377126385173,0.0570251901497948
+1,All Population,5,Prevalence,393,Saint Kitts and Nevis,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0773478148642362,0.0833088222280756,0.0722806833818201
+1,All Population,5,Prevalence,376,Northern Mariana Islands,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0744862272214252,0.0805853756062447,0.0691206185697957
+1,All Population,5,Prevalence,116,Saint Lucia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0755388171617784,0.0816157166580623,0.0698280531989404
+1,All Population,5,Prevalence,82,Greece,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0641074723515688,0.0702364040600693,0.0602244658433843
+1,All Population,5,Prevalence,127,El Salvador,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0637228826414101,0.0683394764626443,0.0589677793501207
+1,All Population,5,Prevalence,118,Suriname,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0905787158901365,0.0983108487230452,0.0840792092048228
+1,All Population,5,Prevalence,195,Namibia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0771536445296582,0.0845481996494795,0.0707961960760768
+1,All Population,5,Prevalence,152,Saudi Arabia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0722765518372556,0.0798602583927244,0.0668795412819318
+1,All Population,5,Prevalence,93,Sweden,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0837488946569716,0.090345712182858,0.0778220150075663
+1,All Population,5,Prevalence,200,Benin,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0769464084451818,0.0852087021713709,0.069995627045598
+1,All Population,5,Prevalence,59,Latvia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0711710418073517,0.0760055500646022,0.067230590382396
+1,All Population,5,Prevalence,197,Eswatini,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0754237619918883,0.0821859910934321,0.0690363181503596
+1,All Population,5,Prevalence,66,Brunei Darussalam,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0718848117800764,0.0774549489823776,0.0667341315857137
+1,All Population,5,Prevalence,413,Tokelau,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0743792679020315,0.0805368356414871,0.0692614473578865
+1,All Population,5,Prevalence,149,Palestine,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0812712048649904,0.0873122092783592,0.0759921102479494
+1,All Population,5,Prevalence,204,Chad,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0794611774853189,0.0877801368488897,0.0721528579749877
+1,All Population,5,Prevalence,48,Hungary,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0810770130390749,0.0870048654619623,0.0768715648724591
+1,All Population,5,Prevalence,145,Kuwait,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0779802526895139,0.0842053347759218,0.0726944434896384
+1,All Population,5,Prevalence,185,Rwanda,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0650533305643687,0.0711821372462833,0.0593360625247095
+1,All Population,5,Prevalence,209,Guinea-Bissau,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0824027348382261,0.0900691767908661,0.0752979159853815
+1,All Population,5,Prevalence,111,Dominican Republic,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0918893077575972,0.099720615540438,0.0859730197326857
+1,All Population,5,Prevalence,211,Mali,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0758118799947354,0.0843529276283281,0.0677786294391284
+1,All Population,5,Prevalence,129,Honduras,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0692709291303854,0.0745780085529602,0.0644495944994198
+1,All Population,5,Prevalence,385,Puerto Rico,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0854698178904863,0.090855619593635,0.0794765520322904
+1,All Population,5,Prevalence,84,Ireland,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0618514266656486,0.0670751358850341,0.056775729133861
+1,All Population,5,Prevalence,202,Cameroon,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0872444566902076,0.0966065557635441,0.078915428782264
+1,All Population,5,Prevalence,212,Mauritania,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0855939279755412,0.0956695849908732,0.0769872404276357
+1,All Population,5,Prevalence,178,Eritrea,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0685151592852729,0.0747444694458646,0.0627433544027046
+1,All Population,5,Prevalence,213,Niger,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0795133098879788,0.0885717636560964,0.0716847882926886
+1,All Population,5,Prevalence,8,Taiwan,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.062235664523967,0.0668267612428888,0.0571966753704843
+1,All Population,5,Prevalence,140,Bahrain,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0706999998926884,0.0764498798158341,0.065149089797422
+1,All Population,5,Prevalence,119,Trinidad and Tobago,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0869831185084374,0.0935323411952659,0.080086955896427
+1,All Population,5,Prevalence,160,Afghanistan,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0891633016317556,0.0973315063151123,0.0835569073938755
+1,All Population,5,Prevalence,72,New Zealand,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0662152482912136,0.0714901790401565,0.0619657161169904
+1,All Population,5,Prevalence,151,Qatar,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0732621107902668,0.0790565518471652,0.0673936378656658
+1,All Population,5,Prevalence,422,United States Virgin Islands,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0729554993201743,0.0779609699717465,0.067559963499375
+1,All Population,5,Prevalence,163,India,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0615515180363011,0.0673017191129721,0.0574015880599868
+1,All Population,5,Prevalence,369,Nauru,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0832238402840722,0.0908666957207103,0.0771617995552653
+1,All Population,5,Prevalence,154,Tunisia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0685105548208185,0.0750506871491373,0.062979279991716
+1,All Population,5,Prevalence,396,San Marino,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0885092624109197,0.0987120338439784,0.079375914579399
+1,All Population,5,Prevalence,113,Guyana,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0818295125672248,0.0885245850695561,0.0762584214349544
+1,All Population,5,Prevalence,164,Nepal,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0598768776217954,0.0654074574446875,0.0551234259088097
+1,All Population,5,Prevalence,187,Somalia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0629493448866968,0.0686162880903489,0.0576257029545736
+1,All Population,5,Prevalence,305,Bermuda,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0933770632301923,0.1012213820106027,0.0855543533891904
+1,All Population,5,Prevalence,206,Gambia,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0872875344503495,0.096615131801219,0.0790691414513456
+1,All Population,5,Prevalence,147,Libya,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0954867903508607,0.1034952465179608,0.089076762073725
+1,All Population,5,Prevalence,214,Nigeria,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0739272480882099,0.0805380715561699,0.068122172274406
+1,All Population,5,Prevalence,349,Greenland,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0812175587613625,0.0873707533050799,0.0761336838943586
+1,All Population,5,Prevalence,416,Tuvalu,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0828277265587164,0.0893947811130904,0.0771780030039636
+1,All Population,5,Prevalence,106,Bahamas,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0791306990316117,0.0855836630318415,0.0733157473650782
+1,All Population,5,Prevalence,102,United States of America,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0935208088876436,0.0991903454926045,0.0892078549088596
+1,All Population,5,Prevalence,131,Nicaragua,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0682140669192852,0.0741619892271261,0.0635207667913879
+1,All Population,5,Prevalence,165,Pakistan,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0607361375186435,0.0664391216535162,0.0563297053420959
+1,All Population,5,Prevalence,153,Syrian Arab Republic,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0945362375378911,0.1032960248235712,0.088054916688162
+1,All Population,5,Prevalence,208,Guinea,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.081228333075883,0.0901754492297932,0.073619300149139
+1,All Population,5,Prevalence,190,Uganda,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0649083187507848,0.0709433239532424,0.0593590120622423
+1,All Population,5,Prevalence,95,United Kingdom,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0755026158468959,0.0817602359292578,0.0705867236537623
+1,All Population,5,Prevalence,201,Burkina Faso,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0839418321649944,0.0947702994474292,0.0745636534126938
+1,All Population,5,Prevalence,142,Iran (Islamic Republic of),3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0877291151429191,0.0962309698966644,0.0812339829040961
+1,All Population,5,Prevalence,522,Sudan,3,Both,27,Age-standardized,491,Cardiovascular diseases,2,Percent,2023,0.0931395128453902,0.1017655378906063,0.0863446217588008
