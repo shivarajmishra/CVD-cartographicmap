@@ -1,6 +1,6 @@
-# Analysis - Cardiovascular diseases
+# Mapping Inequities in Cardiovascular Disease and Clinical Trial Distribution
 
-This repository presents a clinical trial representation in cardiovascular health across the countries. It integrates demographic data, population statistics, and geospatial information to visualize and interpret trial distribution as well as the distribution of people living with CVD.
+This repository presents data showing clinical trial distribution in cardiovascular health across the countries. It integrates demographic data, population statistics, and geospatial information to visualize and interpret trial distribution as well as the distribution of people living with CVD.
 These maps are inspired by https://worldmapper.org/.
 
 ## 📁 Repository Contents
